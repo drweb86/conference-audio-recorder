@@ -18,7 +18,7 @@
         </ResourceDictionary>
     </Application.Resources>
     <Application.Styles>
-        <FluentTheme />
+        <Fluent2Theme />
         <Style Selector="Button.hyperlink">
             <Setter Property="Background" Value="Transparent" />
             <Setter Property="Padding" Value="0" />

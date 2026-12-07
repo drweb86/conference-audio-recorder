@@ -1,3 +1,12 @@
+# 2026.12.07
+(unpublished)
+
+## Changes
+
+- Update Avalonia from 12.1.6 to 12.2.1 and switch the theme from Fluent to Fluent 2.
+
+
+
 # 2026.11.14
 
 ## New Features
